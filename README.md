@@ -1,3 +1,4 @@
+
 # Security Vulnerabilities Test Suite
 
 This repository contains intentionally vulnerable code and configurations for testing security scanning tools. These files should **NEVER** be used in production environments.
