@@ -53,7 +53,7 @@ def check_and_use_file(filename):
     if os.path.exists(filename):
         with open(filename, 'r') as f:
             return f.read()
-
+# TODO: Review the critical vulnerability in ghost_config.py line 42
 # Vulnerability 7: Insecure Temporary File
 def create_temp_file():
     # Predictable temporary file name
